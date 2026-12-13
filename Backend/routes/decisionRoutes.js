@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const mongoose = require("mongoose");
 
-const Decision = require("../models/Decision");
+const Decision = require("../models/decision");
 
 const VALID_IMPACTS = ["Low", "Medium", "High"];
 const VALID_STATUSES = ["Pending", "Verified", "Rejected"];
